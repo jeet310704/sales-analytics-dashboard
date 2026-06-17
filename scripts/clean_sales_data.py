@@ -1,30 +1,86 @@
 """
-Phase 2: Data Cleaning Script
-Sales Analytics Dashboard
+Sales Analytics Dashboard – Data Cleaning Script
+-------------------------------------------------
+Reusable template: replace data/raw/sales_data_raw.csv with any
+sales CSV that contains the required columns, then re-run this
+script to regenerate the cleaned dataset, database, and reports.
 """
 
+import sys
 import pandas as pd
 import os
 
 # ─────────────────────────────────────────────
 # STEP 1 – Load the raw dataset
 # ─────────────────────────────────────────────
-# Build a path that works no matter where you run the script from
-BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-RAW_PATH = os.path.join(BASE_DIR, "..", "data", "raw", "sales_data_raw.csv")
+BASE_DIR   = os.path.dirname(os.path.abspath(__file__))
+RAW_PATH   = os.path.join(BASE_DIR, "..", "data", "raw", "sales_data_raw.csv")
 CLEAN_PATH = os.path.join(BASE_DIR, "..", "data", "processed", "sales_data_clean.csv")
 
 df = pd.read_csv(RAW_PATH)
 
-# Track original row count so we can report how many rows were removed later
 original_row_count = len(df)
 
 print("=" * 55)
-print("  SALES DATA CLEANING – Phase 2")
+print("  SALES DATA CLEANING")
 print("=" * 55)
 
 # ─────────────────────────────────────────────
-# STEP 2 – Basic exploration
+# STEP 2 – Validate input schema
+# Runs before any transformation so problems are
+# caught immediately with a clear error message.
+# ─────────────────────────────────────────────
+REQUIRED_COLUMNS = [
+    "Order ID", "Order Date", "Customer ID", "Customer Segment",
+    "Product", "Category", "City", "State",
+    "Quantity", "Revenue", "Cost"
+]
+NUMERIC_COLUMNS = ["Quantity", "Revenue", "Cost"]
+
+print("\n  Validating input file...")
+
+# 2a – All required columns must be present
+missing_cols = [c for c in REQUIRED_COLUMNS if c not in df.columns]
+if missing_cols:
+    print("\n  ERROR: Required column(s) missing from your CSV:")
+    for col in missing_cols:
+        print(f"    - {col}")
+    print(f"\n  Your columns  : {df.columns.tolist()}")
+    print(f"  Required      : {REQUIRED_COLUMNS}")
+    print("\n  Fix: rename your column headers to match and re-run.\n")
+    sys.exit(1)
+print(f"  Column check    : PASSED  ({len(REQUIRED_COLUMNS)} required columns present)")
+
+# 2b – Quantity, Revenue, Cost must be numeric
+numeric_issues = []
+for col in NUMERIC_COLUMNS:
+    original_nulls = int(df[col].isna().sum())
+    coerced = pd.to_numeric(df[col], errors="coerce")
+    bad_count = int(coerced.isna().sum()) - original_nulls
+    if bad_count > 0:
+        numeric_issues.append((col, bad_count))
+        df[col] = coerced          # replace bad values with NaN; dropped in Step 4
+
+if numeric_issues:
+    print("  Numeric check   : WARNING – non-numeric values found (rows will be dropped):")
+    for col, count in numeric_issues:
+        print(f"    - '{col}': {count} affected row(s)")
+else:
+    print("  Numeric check   : PASSED  (Quantity, Revenue, Cost are all numeric)")
+
+# 2c – Order Date must be parseable as a date
+parsed_dates  = pd.to_datetime(df["Order Date"], errors="coerce")
+original_date_nulls = int(df["Order Date"].isna().sum())
+unparseable   = int(parsed_dates.isna().sum()) - original_date_nulls
+if unparseable > 0:
+    print(f"  Date check      : WARNING – {unparseable} row(s) have unparseable dates (will be dropped)")
+else:
+    print("  Date check      : PASSED  (all Order Date values are valid dates)")
+
+print("  Validation complete.\n")
+
+# ─────────────────────────────────────────────
+# STEP 3 – Basic exploration
 # (understanding the data before changing it)
 # ─────────────────────────────────────────────
 print("\n[1] First 5 rows:")
@@ -57,7 +113,7 @@ df = df.drop_duplicates()
 # In a real project you would investigate first.
 # ─────────────────────────────────────────────
 missing_before = df.isnull().sum().sum()
-df = df.dropna(subset=["Order ID", "Order Date", "Revenue", "Cost"])
+df = df.dropna(subset=["Order ID", "Order Date", "Revenue", "Cost", "Quantity"])
 
 # Fill any remaining minor gaps with sensible defaults
 df["Customer Segment"] = df["Customer Segment"].fillna("Unknown")
@@ -70,7 +126,9 @@ missing_handled = missing_before
 # Pandas reads dates as plain text by default.
 # Converting lets us do date arithmetic later.
 # ─────────────────────────────────────────────
-df["Order Date"] = pd.to_datetime(df["Order Date"], format="%Y-%m-%d")
+# errors="coerce" accepts any parseable date format (YYYY-MM-DD, MM/DD/YYYY, etc.)
+# Rows with unparseable dates become NaT and are dropped in the next step
+df["Order Date"] = pd.to_datetime(df["Order Date"], errors="coerce")
 
 # ─────────────────────────────────────────────
 # STEP 6 – Create new date-based columns
