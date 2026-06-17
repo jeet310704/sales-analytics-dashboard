@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+venv/
+.venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Large binary files — regenerate locally using the scripts
+database/sales_analytics.db
+
+# Power BI binary — share via screenshot or OneDrive link instead
+# dashboard/*.pbix
+
+# Claude Code internal settings
+.claude/
+
+# IDE
+.vscode/
+.idea/

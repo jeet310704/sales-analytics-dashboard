@@ -1,0 +1,136 @@
+================================================================
+  Sales Analytics Dashboard – DAX Measures Reference
+  Phase 4 | Paste these into Power BI > New Measure
+================================================================
+
+TABLE NAME: After importing the CSV, rename the table to "Sales"
+  How: In the Fields pane on the right, right-click the table
+       name → Rename → type "Sales" → press Enter.
+
+----------------------------------------------------------------
+MEASURE 1: Total Revenue
+----------------------------------------------------------------
+Total Revenue =
+SUM(Sales[Revenue])
+
+Format as: Currency ($), 0 decimal places
+Use on   : KPI Card, Line Chart Y-axis, Bar Charts
+
+----------------------------------------------------------------
+MEASURE 2: Total Profit
+----------------------------------------------------------------
+Total Profit =
+SUM(Sales[Profit])
+
+Format as: Currency ($), 0 decimal places
+Use on   : KPI Card, Bar Charts
+
+----------------------------------------------------------------
+MEASURE 3: Total Orders
+----------------------------------------------------------------
+Total Orders =
+COUNTROWS(Sales)
+
+Format as: Whole number, no decimals
+Use on   : KPI Card
+
+----------------------------------------------------------------
+MEASURE 4: Average Order Value
+----------------------------------------------------------------
+Average Order Value =
+DIVIDE([Total Revenue], [Total Orders], 0)
+
+  Note: DIVIDE(numerator, denominator, alternate_result)
+        The 0 at the end returns 0 instead of an error
+        if Total Orders is somehow 0 (division-by-zero guard).
+
+Format as: Currency ($), 2 decimal places
+Use on   : KPI Card
+
+----------------------------------------------------------------
+MEASURE 5: Profit Margin %
+----------------------------------------------------------------
+Profit Margin % =
+DIVIDE([Total Profit], [Total Revenue], 0) * 100
+
+Format as: Decimal number, 2 decimal places, add "%" suffix
+           OR use the % button in the Format pane
+Use on   : KPI Card (optional), Tooltip on bar charts
+
+----------------------------------------------------------------
+MEASURE 6: YoY Revenue Growth % (bonus – for interview)
+----------------------------------------------------------------
+YoY Revenue Growth % =
+VAR CurrentYear = MAX(Sales[Year])
+VAR CurrentRev  = CALCULATE([Total Revenue], Sales[Year] = CurrentYear)
+VAR PriorRev    = CALCULATE([Total Revenue], Sales[Year] = CurrentYear - 1)
+RETURN
+    DIVIDE(CurrentRev - PriorRev, PriorRev, 0) * 100
+
+Format as: Decimal number, 2 decimal places, add "%" suffix
+Use on   : KPI Card (shows +7.4% when Year slicer = 2024)
+
+================================================================
+FIELD REFERENCE – column names exactly as they appear in Power BI
+================================================================
+
+Column name in CSV          Power BI DAX reference
+--------------------------  ----------------------------
+Order ID                    Sales[Order ID]
+Order Date                  Sales[Order Date]
+Customer ID                 Sales[Customer ID]
+Customer Segment            Sales[Customer Segment]
+Product                     Sales[Product]
+Category                    Sales[Category]
+City                        Sales[City]
+State                       Sales[State]
+Quantity                    Sales[Quantity]
+Revenue                     Sales[Revenue]
+Cost                        Sales[Cost]
+Profit                      Sales[Profit]
+Year                        Sales[Year]
+Month                       Sales[Month]
+Month-Year                  Sales[Month-Year]
+Quarter                     Sales[Quarter]
+Profit Margin %             Sales[Profit Margin %]
+
+================================================================
+DATA TYPE SETTINGS (set these in Power Query / Transform Data)
+================================================================
+
+Column          Set data type to
+--------------  -------------------------
+Order Date      Date
+Revenue         Decimal Number
+Cost            Decimal Number
+Profit          Decimal Number
+Profit Margin % Decimal Number
+Quantity        Whole Number
+Year            Whole Number
+Month           Whole Number
+
+================================================================
+VERIFIED EXPECTED VALUES (from your actual dataset)
+================================================================
+
+Use these to confirm your DAX measures are working correctly
+after you build each card.
+
+  Total Revenue        = $256,332
+  Total Profit         = $50,202
+  Total Orders         = 500
+  Avg Order Value      = $512.66
+  Avg Profit Margin %  = 20.96%
+
+  Revenue 2023         = $123,603
+  Revenue 2024         = $132,729
+  YoY Growth           = +7.37%
+
+  Technology Revenue   = $133,157   (51.95% of total)
+  Furniture Revenue    = $117,337   (45.78% of total)
+  Office Supplies Rev  = $5,837     ( 2.28% of total)
+
+  Top Product          = Laptop     ($52,078)
+  Top Segment (AOV)    = Corporate  ($612.90 avg order)
+  Top State            = California ($59,235)
+================================================================

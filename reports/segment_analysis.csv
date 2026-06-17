@@ -1,0 +1,5 @@
+Customer_Segment,Orders,Total_Revenue,Total_Profit,Avg_Order_Value,Avg_Profit_Margin_Pct
+Corporate,159,97450.72,19799.48,612.9,21.05
+Consumer,182,86845.8,16870.95,477.17,21.19
+Home Office,83,43137.99,8372.23,519.73,19.88
+Small Business,76,28897.64,5159.68,380.23,21.44

@@ -1,0 +1,501 @@
+Order ID,Order Date,Customer ID,Customer Segment,Product,Category,City,State,Quantity,Revenue,Cost,Profit
+ORD-00001,2024-10-16,CUST-1456,Consumer,Mouse,Technology,Los Angeles,California,2,37.46,30.24,7.22
+ORD-00002,2024-08-27,CUST-2728,Consumer,Mouse,Technology,Austin,Texas,3,39.15,33.99,5.16
+ORD-00003,2024-07-12,CUST-2718,Consumer,Office Chair,Furniture,Denver,Colorado,1,208.27,164.7,43.57
+ORD-00004,2023-08-09,CUST-4920,Home Office,USB Hub,Technology,Los Angeles,California,4,193.0,158.64,34.36
+ORD-00005,2024-04-15,CUST-3196,Consumer,Notebook,Office Supplies,Jacksonville,Florida,5,116.95,86.35,30.6
+ORD-00006,2024-08-14,CUST-1787,Home Office,Mouse,Technology,Nashville,Tennessee,5,372.4,296.3,76.1
+ORD-00007,2024-01-25,CUST-2138,Corporate,Stapler,Office Supplies,San Antonio,Texas,6,69.84,55.14,14.7
+ORD-00008,2024-10-25,CUST-1292,Corporate,Mouse,Technology,Chicago,Illinois,3,111.09,86.91,24.18
+ORD-00009,2024-07-24,CUST-1899,Corporate,Pen Set,Office Supplies,Houston,Texas,1,4.34,3.39,0.95
+ORD-00010,2023-08-05,CUST-4740,Small Business,Highlighters,Office Supplies,Houston,Texas,3,25.53,17.97,7.56
+ORD-00011,2023-05-27,CUST-2084,Consumer,Scissors,Office Supplies,Houston,Texas,2,28.54,20.04,8.5
+ORD-00012,2023-08-13,CUST-1566,Corporate,Laptop,Technology,Portland,Oregon,3,2324.7,2029.26,295.44
+ORD-00013,2024-09-02,CUST-1260,Consumer,Couch,Furniture,Austin,Texas,1,1193.48,882.65,310.83
+ORD-00014,2023-04-28,CUST-3792,Small Business,Highlighters,Office Supplies,Los Angeles,California,8,57.6,43.84,13.76
+ORD-00015,2023-09-27,CUST-4980,Corporate,Monitor,Technology,Atlanta,Georgia,3,823.59,673.83,149.76
+ORD-00016,2023-06-06,CUST-2531,Home Office,Coffee Table,Furniture,Minneapolis,Minnesota,1,270.58,211.77,58.81
+ORD-00017,2024-01-07,CUST-4599,Small Business,Paper Ream,Office Supplies,New York,New York,1,15.83,11.02,4.81
+ORD-00018,2024-05-12,CUST-4342,Consumer,Stapler,Office Supplies,Los Angeles,California,1,19.41,14.51,4.9
+ORD-00019,2024-09-13,CUST-2733,Small Business,Paper Ream,Office Supplies,Seattle,Washington,2,19.68,14.38,5.3
+ORD-00020,2024-06-13,CUST-2849,Consumer,Headset,Technology,New York,New York,1,114.42,94.24,20.18
+ORD-00021,2024-12-25,CUST-3584,Consumer,Laptop,Technology,Portland,Oregon,3,2207.64,1906.29,301.35
+ORD-00022,2023-08-08,CUST-3208,Consumer,Folder Pack,Office Supplies,Fort Worth,Texas,2,21.52,16.32,5.2
+ORD-00023,2023-04-07,CUST-1397,Corporate,Desk Lamp,Furniture,San Jose,California,10,628.5,478.1,150.4
+ORD-00024,2023-04-11,CUST-1248,Corporate,Monitor,Technology,Houston,Texas,2,470.88,395.1,75.78
+ORD-00025,2023-10-13,CUST-2894,Consumer,Tape Dispenser,Office Supplies,Boston,Massachusetts,3,39.3,32.1,7.2
+ORD-00026,2024-07-07,CUST-4424,Consumer,Mouse,Technology,Chicago,Illinois,2,79.14,68.56,10.58
+ORD-00027,2023-03-02,CUST-1674,Consumer,Binder,Office Supplies,Tucson,Arizona,3,32.43,25.5,6.93
+ORD-00028,2024-07-23,CUST-3711,Home Office,Webcam,Technology,Houston,Texas,1,43.64,35.26,8.38
+ORD-00029,2023-11-18,CUST-1234,Consumer,Coffee Table,Furniture,Chicago,Illinois,1,348.49,291.37,57.12
+ORD-00030,2024-09-01,CUST-1278,Corporate,Monitor,Technology,Fresno,California,1,354.6,292.42,62.18
+ORD-00031,2023-03-25,CUST-2717,Corporate,Monitor Stand,Furniture,Tucson,Arizona,1,42.69,32.26,10.43
+ORD-00032,2024-02-10,CUST-1536,Corporate,Headset,Technology,Tucson,Arizona,3,477.66,425.91,51.75
+ORD-00033,2024-07-30,CUST-1409,Consumer,Webcam,Technology,Los Angeles,California,1,69.46,61.41,8.05
+ORD-00034,2023-10-19,CUST-1646,Corporate,Whiteboard,Furniture,Columbus,Ohio,1,233.6,178.21,55.39
+ORD-00035,2024-07-21,CUST-2226,Small Business,Keyboard,Technology,Houston,Texas,1,101.93,82.28,19.65
+ORD-00036,2023-10-16,CUST-3477,Consumer,Webcam,Technology,Austin,Texas,1,66.56,52.6,13.96
+ORD-00037,2024-10-11,CUST-2734,Home Office,Headset,Technology,Denver,Colorado,3,364.74,313.92,50.82
+ORD-00038,2024-07-18,CUST-3890,Corporate,Monitor,Technology,Fresno,California,1,369.18,322.75,46.43
+ORD-00039,2024-01-14,CUST-3385,Corporate,Office Chair,Furniture,Philadelphia,Pennsylvania,5,2489.0,1858.55,630.45
+ORD-00040,2024-01-02,CUST-1860,Corporate,Highlighters,Office Supplies,Nashville,Tennessee,3,35.43,27.21,8.22
+ORD-00041,2023-06-08,CUST-4791,Small Business,Stapler,Office Supplies,Miami,Florida,1,7.61,5.5,2.11
+ORD-00042,2024-02-26,CUST-4285,Corporate,Paper Ream,Office Supplies,Houston,Texas,5,63.2,51.5,11.7
+ORD-00043,2024-04-26,CUST-1911,Consumer,Highlighters,Office Supplies,Phoenix,Arizona,1,10.51,8.36,2.15
+ORD-00044,2023-07-17,CUST-2632,Consumer,Binder,Office Supplies,San Antonio,Texas,4,36.0,26.28,9.72
+ORD-00045,2023-12-06,CUST-4847,Consumer,Binder,Office Supplies,Chicago,Illinois,1,12.33,9.74,2.59
+ORD-00046,2024-03-20,CUST-2415,Home Office,Tablet,Technology,Kansas City,Missouri,1,325.86,257.82,68.04
+ORD-00047,2023-02-15,CUST-3903,Corporate,Coffee Table,Furniture,San Francisco,California,1,380.78,286.86,93.92
+ORD-00048,2024-03-17,CUST-1286,Small Business,Folder Pack,Office Supplies,Philadelphia,Pennsylvania,1,22.11,16.02,6.09
+ORD-00049,2023-11-13,CUST-3731,Corporate,Whiteboard,Furniture,Jacksonville,Florida,2,175.58,133.72,41.86
+ORD-00050,2023-06-28,CUST-3521,Corporate,Office Chair,Furniture,Phoenix,Arizona,3,717.45,536.55,180.9
+ORD-00051,2023-11-26,CUST-2904,Corporate,Scissors,Office Supplies,San Jose,California,1,19.32,13.81,5.51
+ORD-00052,2023-03-28,CUST-2162,Corporate,Monitor Stand,Furniture,Los Angeles,California,1,94.62,77.12,17.5
+ORD-00053,2023-07-23,CUST-1603,Consumer,Printer,Technology,Columbus,Ohio,5,1485.55,1245.35,240.2
+ORD-00054,2024-08-12,CUST-1796,Home Office,Desk Lamp,Furniture,Houston,Texas,4,210.32,178.08,32.24
+ORD-00055,2023-04-20,CUST-4188,Corporate,Scanner,Technology,Dallas,Texas,1,169.26,133.61,35.65
+ORD-00056,2023-05-17,CUST-4282,Corporate,Coffee Table,Furniture,Columbus,Ohio,3,1177.68,867.03,310.65
+ORD-00057,2024-05-31,CUST-2747,Home Office,Bookshelf,Furniture,Denver,Colorado,1,155.77,126.45,29.32
+ORD-00058,2024-10-14,CUST-2135,Home Office,Filing Cabinet,Furniture,Phoenix,Arizona,1,115.26,93.17,22.09
+ORD-00059,2023-11-24,CUST-4657,Corporate,Mouse,Technology,San Antonio,Texas,2,40.72,35.28,5.44
+ORD-00060,2023-12-05,CUST-3222,Corporate,USB Hub,Technology,San Diego,California,1,46.96,36.94,10.02
+ORD-00061,2024-08-12,CUST-2558,Corporate,Binder,Office Supplies,Denver,Colorado,2,25.8,17.94,7.86
+ORD-00062,2024-07-13,CUST-4276,Corporate,Mouse,Technology,Phoenix,Arizona,3,121.59,102.84,18.75
+ORD-00063,2024-02-19,CUST-3966,Consumer,Bookshelf,Furniture,Kansas City,Missouri,2,366.98,269.56,97.42
+ORD-00064,2024-11-09,CUST-1111,Consumer,Couch,Furniture,Chicago,Illinois,2,1136.1,912.18,223.92
+ORD-00065,2023-12-12,CUST-4117,Small Business,USB Hub,Technology,Houston,Texas,2,28.9,25.74,3.16
+ORD-00066,2023-12-25,CUST-1918,Corporate,Pen Set,Office Supplies,Denver,Colorado,1,18.0,14.4,3.6
+ORD-00067,2023-06-06,CUST-1977,Consumer,Folder Pack,Office Supplies,Fresno,California,2,27.94,22.1,5.84
+ORD-00068,2024-09-12,CUST-3487,Small Business,Stapler,Office Supplies,Sacramento,California,1,8.64,7.16,1.48
+ORD-00069,2024-11-24,CUST-4719,Small Business,Filing Cabinet,Furniture,New York,New York,1,257.7,197.4,60.3
+ORD-00070,2023-11-05,CUST-4482,Corporate,Folder Pack,Office Supplies,Nashville,Tennessee,2,24.86,19.02,5.84
+ORD-00071,2024-06-02,CUST-3652,Consumer,Tape Dispenser,Office Supplies,Los Angeles,California,4,63.32,46.6,16.72
+ORD-00072,2024-12-25,CUST-1626,Corporate,Binder,Office Supplies,Columbus,Ohio,2,26.32,18.88,7.44
+ORD-00073,2024-08-29,CUST-2099,Consumer,Monitor,Technology,Phoenix,Arizona,2,651.54,525.4,126.14
+ORD-00074,2024-11-15,CUST-2552,Consumer,Monitor Stand,Furniture,Chicago,Illinois,1,43.84,32.73,11.11
+ORD-00075,2024-09-02,CUST-3872,Small Business,Coffee Table,Furniture,Fresno,California,2,261.7,197.66,64.04
+ORD-00076,2023-09-04,CUST-3828,Corporate,Tape Dispenser,Office Supplies,Nashville,Tennessee,3,14.46,11.52,2.94
+ORD-00077,2023-11-10,CUST-3719,Corporate,Coffee Table,Furniture,Philadelphia,Pennsylvania,2,772.14,598.52,173.62
+ORD-00078,2024-04-09,CUST-2109,Consumer,Mouse,Technology,Philadelphia,Pennsylvania,3,179.91,141.42,38.49
+ORD-00079,2023-07-16,CUST-1886,Home Office,Tablet,Technology,Sacramento,California,1,538.73,462.32,76.41
+ORD-00080,2023-07-18,CUST-2213,Consumer,Laptop,Technology,San Francisco,California,1,747.72,663.29,84.43
+ORD-00081,2023-10-27,CUST-3856,Small Business,Couch,Furniture,Los Angeles,California,2,760.32,614.72,145.6
+ORD-00082,2023-12-15,CUST-1755,Small Business,Printer,Technology,Los Angeles,California,2,226.26,188.76,37.5
+ORD-00083,2024-12-03,CUST-1219,Consumer,Binder,Office Supplies,Los Angeles,California,2,12.7,9.48,3.22
+ORD-00084,2024-09-02,CUST-4238,Corporate,Sticky Notes,Office Supplies,Dallas,Texas,10,65.9,46.6,19.3
+ORD-00085,2023-11-09,CUST-3329,Corporate,Standing Desk,Furniture,Fresno,California,3,1335.66,1092.84,242.82
+ORD-00086,2023-06-10,CUST-1982,Consumer,Laptop,Technology,San Diego,California,1,1129.08,944.69,184.39
+ORD-00087,2023-10-23,CUST-3895,Consumer,Notebook,Office Supplies,San Francisco,California,3,78.69,56.34,22.35
+ORD-00088,2024-11-08,CUST-4292,Small Business,Coffee Table,Furniture,Houston,Texas,1,139.07,112.78,26.29
+ORD-00089,2023-03-03,CUST-1679,Home Office,Storage Rack,Furniture,Tucson,Arizona,1,112.48,88.31,24.17
+ORD-00090,2024-02-17,CUST-4861,Consumer,Couch,Furniture,Los Angeles,California,1,410.21,323.92,86.29
+ORD-00091,2023-09-14,CUST-1105,Consumer,Folder Pack,Office Supplies,Fort Worth,Texas,4,29.32,21.08,8.24
+ORD-00092,2024-08-13,CUST-1164,Home Office,Scanner,Technology,Charlotte,North Carolina,2,430.68,374.82,55.86
+ORD-00093,2024-10-12,CUST-4335,Corporate,Headset,Technology,San Diego,California,1,74.04,65.13,8.91
+ORD-00094,2024-02-26,CUST-3841,Corporate,Sticky Notes,Office Supplies,Boston,Massachusetts,1,6.96,5.3,1.66
+ORD-00095,2023-11-28,CUST-1474,Small Business,Coffee Table,Furniture,Las Vegas,Nevada,2,217.3,160.5,56.8
+ORD-00096,2023-02-25,CUST-1768,Corporate,Couch,Furniture,Charlotte,North Carolina,2,1845.7,1511.98,333.72
+ORD-00097,2023-10-22,CUST-2794,Small Business,Office Chair,Furniture,Sacramento,California,1,356.67,290.48,66.19
+ORD-00098,2024-07-18,CUST-1056,Corporate,Monitor,Technology,Dallas,Texas,2,449.56,358.74,90.82
+ORD-00099,2023-10-26,CUST-3084,Home Office,Couch,Furniture,Kansas City,Missouri,2,1151.52,892.48,259.04
+ORD-00100,2024-09-05,CUST-3081,Home Office,Monitor,Technology,Phoenix,Arizona,6,2473.62,2085.0,388.62
+ORD-00101,2024-06-03,CUST-2094,Home Office,Webcam,Technology,Las Vegas,Nevada,5,503.65,410.95,92.7
+ORD-00102,2024-04-02,CUST-3206,Corporate,Scanner,Technology,San Antonio,Texas,10,2391.5,1899.3,492.2
+ORD-00103,2023-09-02,CUST-3342,Consumer,Sticky Notes,Office Supplies,New York,New York,4,35.6,25.88,9.72
+ORD-00104,2024-01-31,CUST-3718,Home Office,Stapler,Office Supplies,San Jose,California,2,15.22,11.48,3.74
+ORD-00105,2023-04-13,CUST-4580,Home Office,Printer,Technology,New York,New York,8,1125.44,893.68,231.76
+ORD-00106,2023-03-18,CUST-2923,Home Office,Tablet,Technology,San Francisco,California,5,3297.25,2624.6,672.65
+ORD-00107,2024-06-30,CUST-2556,Small Business,Couch,Furniture,Atlanta,Georgia,3,1151.46,964.62,186.84
+ORD-00108,2023-10-22,CUST-1931,Home Office,Standing Desk,Furniture,Denver,Colorado,1,764.63,637.14,127.49
+ORD-00109,2023-11-03,CUST-4700,Consumer,Laptop,Technology,Phoenix,Arizona,2,1800.5,1574.84,225.66
+ORD-00110,2024-08-02,CUST-3792,Home Office,Monitor,Technology,Columbus,Ohio,2,603.94,491.28,112.66
+ORD-00111,2024-08-20,CUST-1586,Consumer,Couch,Furniture,Houston,Texas,5,2049.2,1528.2,521.0
+ORD-00112,2024-11-24,CUST-3238,Consumer,Monitor Stand,Furniture,Kansas City,Missouri,3,156.24,113.85,42.39
+ORD-00113,2024-04-12,CUST-4462,Consumer,Tape Dispenser,Office Supplies,Los Angeles,California,1,8.29,6.43,1.86
+ORD-00114,2024-12-17,CUST-2209,Consumer,Sticky Notes,Office Supplies,Phoenix,Arizona,3,22.23,16.2,6.03
+ORD-00115,2023-02-20,CUST-4729,Corporate,Whiteboard,Furniture,Nashville,Tennessee,1,96.8,72.22,24.58
+ORD-00116,2023-07-14,CUST-3543,Consumer,Stapler,Office Supplies,Charlotte,North Carolina,1,31.41,23.07,8.34
+ORD-00117,2024-03-27,CUST-1136,Corporate,Notebook,Office Supplies,Minneapolis,Minnesota,1,12.03,9.23,2.8
+ORD-00118,2024-07-06,CUST-4589,Small Business,Whiteboard,Furniture,Las Vegas,Nevada,2,204.38,151.96,52.42
+ORD-00119,2023-10-30,CUST-4057,Small Business,Tape Dispenser,Office Supplies,Sacramento,California,5,30.8,21.35,9.45
+ORD-00120,2024-11-21,CUST-2627,Small Business,Highlighters,Office Supplies,Los Angeles,California,1,6.53,5.16,1.37
+ORD-00121,2024-01-13,CUST-3755,Home Office,USB Hub,Technology,Las Vegas,Nevada,1,48.8,42.91,5.89
+ORD-00122,2023-01-26,CUST-3537,Small Business,Storage Rack,Furniture,Houston,Texas,5,315.7,234.75,80.95
+ORD-00123,2023-11-06,CUST-3659,Corporate,Laptop,Technology,Phoenix,Arizona,5,4805.15,4231.55,573.6
+ORD-00124,2023-05-19,CUST-2591,Corporate,Scissors,Office Supplies,San Diego,California,2,29.5,23.82,5.68
+ORD-00125,2023-04-12,CUST-4414,Corporate,Whiteboard,Furniture,New York,New York,8,932.4,734.96,197.44
+ORD-00126,2024-01-07,CUST-1406,Small Business,Monitor Stand,Furniture,New York,New York,6,301.26,219.3,81.96
+ORD-00127,2024-04-10,CUST-1375,Corporate,Storage Rack,Furniture,Sacramento,California,10,568.0,455.6,112.4
+ORD-00128,2024-08-01,CUST-1840,Consumer,Paper Ream,Office Supplies,Fort Worth,Texas,4,52.84,42.0,10.84
+ORD-00129,2024-09-02,CUST-1011,Consumer,Stapler,Office Supplies,Jacksonville,Florida,5,128.7,104.85,23.85
+ORD-00130,2023-05-15,CUST-1060,Consumer,Folder Pack,Office Supplies,Philadelphia,Pennsylvania,3,26.46,21.81,4.65
+ORD-00131,2024-06-22,CUST-1465,Home Office,Monitor Stand,Furniture,Austin,Texas,6,203.94,159.24,44.7
+ORD-00132,2023-02-14,CUST-3978,Home Office,Scissors,Office Supplies,Phoenix,Arizona,10,129.5,107.2,22.3
+ORD-00133,2024-02-16,CUST-2746,Corporate,Couch,Furniture,New York,New York,1,453.59,348.47,105.12
+ORD-00134,2023-10-09,CUST-3557,Corporate,Monitor Stand,Furniture,San Antonio,Texas,2,138.36,111.68,26.68
+ORD-00135,2024-03-16,CUST-1406,Home Office,Scanner,Technology,Seattle,Washington,1,98.06,82.25,15.81
+ORD-00136,2023-12-14,CUST-4389,Corporate,Standing Desk,Furniture,Philadelphia,Pennsylvania,8,4154.72,3375.12,779.6
+ORD-00137,2024-12-04,CUST-4780,Corporate,Monitor,Technology,Los Angeles,California,4,862.48,696.56,165.92
+ORD-00138,2024-07-23,CUST-1245,Corporate,Monitor Stand,Furniture,Indianapolis,Indiana,6,362.94,267.9,95.04
+ORD-00139,2024-03-09,CUST-4555,Small Business,Webcam,Technology,Columbus,Ohio,1,74.75,61.65,13.1
+ORD-00140,2024-11-03,CUST-2975,Consumer,Scanner,Technology,San Antonio,Texas,4,796.88,657.56,139.32
+ORD-00141,2024-07-28,CUST-4991,Home Office,Coffee Table,Furniture,New York,New York,1,382.77,284.4,98.37
+ORD-00142,2023-07-04,CUST-2119,Home Office,Headset,Technology,San Antonio,Texas,3,163.47,143.04,20.43
+ORD-00143,2023-03-13,CUST-1581,Home Office,Notebook,Office Supplies,Denver,Colorado,1,9.71,7.44,2.27
+ORD-00144,2024-01-14,CUST-2276,Home Office,Folder Pack,Office Supplies,Columbus,Ohio,4,81.68,65.92,15.76
+ORD-00145,2023-02-20,CUST-3760,Consumer,Desk Lamp,Furniture,San Jose,California,4,172.32,139.56,32.76
+ORD-00146,2023-04-27,CUST-2413,Corporate,Tablet,Technology,San Jose,California,2,1202.96,1067.14,135.82
+ORD-00147,2024-09-05,CUST-1224,Consumer,Mouse,Technology,Denver,Colorado,1,56.23,48.21,8.02
+ORD-00148,2024-05-24,CUST-4059,Corporate,Scanner,Technology,San Francisco,California,4,626.88,500.16,126.72
+ORD-00149,2023-03-15,CUST-2626,Small Business,Laptop,Technology,Dallas,Texas,2,1495.22,1277.86,217.36
+ORD-00150,2024-02-19,CUST-3906,Corporate,USB Hub,Technology,New York,New York,3,80.01,64.11,15.9
+ORD-00151,2024-12-07,CUST-4767,Consumer,Standing Desk,Furniture,Houston,Texas,2,1474.64,1147.76,326.88
+ORD-00152,2023-11-14,CUST-4054,Consumer,Keyboard,Technology,New York,New York,1,77.51,64.33,13.18
+ORD-00153,2023-12-24,CUST-2438,Home Office,Stapler,Office Supplies,Houston,Texas,3,29.73,23.79,5.94
+ORD-00154,2024-11-02,CUST-1308,Consumer,Tape Dispenser,Office Supplies,Dallas,Texas,3,32.55,24.21,8.34
+ORD-00155,2024-08-01,CUST-3633,Corporate,Monitor Stand,Furniture,Chicago,Illinois,1,30.57,24.1,6.47
+ORD-00156,2023-10-09,CUST-3422,Consumer,Whiteboard,Furniture,Dallas,Texas,1,56.76,45.27,11.49
+ORD-00157,2024-10-22,CUST-4539,Small Business,Tablet,Technology,Austin,Texas,4,2085.52,1725.44,360.08
+ORD-00158,2023-02-12,CUST-2842,Small Business,Filing Cabinet,Furniture,Philadelphia,Pennsylvania,1,194.67,160.86,33.81
+ORD-00159,2023-04-16,CUST-4321,Small Business,Monitor,Technology,San Jose,California,2,447.94,386.28,61.66
+ORD-00160,2024-03-25,CUST-3146,Corporate,Headset,Technology,Minneapolis,Minnesota,3,274.02,220.29,53.73
+ORD-00161,2023-02-23,CUST-4232,Corporate,Headset,Technology,Los Angeles,California,3,383.91,329.4,54.51
+ORD-00162,2024-11-03,CUST-4950,Small Business,Highlighters,Office Supplies,Los Angeles,California,1,10.45,7.31,3.14
+ORD-00163,2024-11-02,CUST-3860,Corporate,Monitor,Technology,Philadelphia,Pennsylvania,4,1217.6,976.68,240.92
+ORD-00164,2024-11-17,CUST-3878,Home Office,Scissors,Office Supplies,Los Angeles,California,1,14.66,11.05,3.61
+ORD-00165,2023-11-13,CUST-1738,Small Business,Printer,Technology,Chicago,Illinois,1,343.43,299.99,43.44
+ORD-00166,2023-04-14,CUST-3079,Home Office,Scissors,Office Supplies,New York,New York,1,9.8,7.04,2.76
+ORD-00167,2024-01-21,CUST-1631,Consumer,Folder Pack,Office Supplies,Boston,Massachusetts,2,18.72,14.3,4.42
+ORD-00168,2024-11-23,CUST-3947,Consumer,Whiteboard,Furniture,Denver,Colorado,1,183.69,149.73,33.96
+ORD-00169,2024-04-25,CUST-4702,Home Office,Storage Rack,Furniture,Kansas City,Missouri,2,224.48,181.56,42.92
+ORD-00170,2024-06-24,CUST-2714,Small Business,Folder Pack,Office Supplies,Los Angeles,California,5,56.1,41.25,14.85
+ORD-00171,2024-07-21,CUST-4826,Consumer,Notebook,Office Supplies,Phoenix,Arizona,5,102.8,81.05,21.75
+ORD-00172,2023-05-31,CUST-4403,Corporate,Paper Ream,Office Supplies,Boston,Massachusetts,2,31.74,22.16,9.58
+ORD-00173,2024-02-10,CUST-3056,Consumer,Standing Desk,Furniture,San Antonio,Texas,4,1450.88,1062.0,388.88
+ORD-00174,2024-10-27,CUST-2373,Home Office,Webcam,Technology,Minneapolis,Minnesota,4,363.48,290.08,73.4
+ORD-00175,2024-04-25,CUST-2837,Corporate,Pen Set,Office Supplies,Houston,Texas,3,52.23,39.06,13.17
+ORD-00176,2024-06-24,CUST-2733,Consumer,Webcam,Technology,Los Angeles,California,3,188.7,154.38,34.32
+ORD-00177,2023-03-06,CUST-1454,Home Office,Coffee Table,Furniture,New York,New York,1,237.55,193.38,44.17
+ORD-00178,2024-03-15,CUST-1006,Corporate,USB Hub,Technology,Chicago,Illinois,2,80.38,66.78,13.6
+ORD-00179,2024-06-22,CUST-3228,Corporate,Scissors,Office Supplies,New York,New York,2,32.64,26.96,5.68
+ORD-00180,2024-01-18,CUST-2038,Home Office,Standing Desk,Furniture,Philadelphia,Pennsylvania,4,3411.0,2612.48,798.52
+ORD-00181,2023-12-07,CUST-1546,Consumer,Bookshelf,Furniture,Las Vegas,Nevada,2,428.98,311.72,117.26
+ORD-00182,2023-07-06,CUST-4323,Consumer,Tape Dispenser,Office Supplies,New York,New York,5,33.6,24.05,9.55
+ORD-00183,2023-11-20,CUST-4823,Consumer,Coffee Table,Furniture,San Jose,California,1,115.3,88.06,27.24
+ORD-00184,2023-02-18,CUST-4546,Corporate,Headset,Technology,Dallas,Texas,8,714.24,600.0,114.24
+ORD-00185,2023-12-14,CUST-4988,Consumer,Highlighters,Office Supplies,Tucson,Arizona,3,25.83,18.45,7.38
+ORD-00186,2023-03-22,CUST-2763,Corporate,Scissors,Office Supplies,Phoenix,Arizona,1,5.42,4.23,1.19
+ORD-00187,2024-04-01,CUST-3468,Home Office,Printer,Technology,San Antonio,Texas,2,224.94,178.64,46.3
+ORD-00188,2024-03-21,CUST-2124,Corporate,Pen Set,Office Supplies,New York,New York,4,55.0,42.6,12.4
+ORD-00189,2024-11-26,CUST-1655,Small Business,Tablet,Technology,Indianapolis,Indiana,1,477.85,419.09,58.76
+ORD-00190,2024-10-22,CUST-2500,Consumer,Pen Set,Office Supplies,Columbus,Ohio,2,32.04,22.3,9.74
+ORD-00191,2023-03-20,CUST-3350,Consumer,Monitor Stand,Furniture,Charlotte,North Carolina,3,126.21,104.94,21.27
+ORD-00192,2024-05-26,CUST-3120,Consumer,Whiteboard,Furniture,Nashville,Tennessee,3,508.38,415.71,92.67
+ORD-00193,2024-12-11,CUST-4753,Small Business,Keyboard,Technology,Portland,Oregon,2,130.52,103.28,27.24
+ORD-00194,2023-03-31,CUST-4319,Corporate,Highlighters,Office Supplies,Indianapolis,Indiana,1,10.27,7.68,2.59
+ORD-00195,2023-11-04,CUST-4487,Consumer,Stapler,Office Supplies,Nashville,Tennessee,1,18.68,15.18,3.5
+ORD-00196,2023-05-23,CUST-1969,Home Office,Scanner,Technology,Fort Worth,Texas,1,153.41,120.11,33.3
+ORD-00197,2023-03-30,CUST-1269,Consumer,Tape Dispenser,Office Supplies,Austin,Texas,1,13.95,9.92,4.03
+ORD-00198,2023-11-21,CUST-3631,Consumer,Coffee Table,Furniture,Philadelphia,Pennsylvania,3,1094.82,819.45,275.37
+ORD-00199,2023-07-06,CUST-4144,Small Business,Office Chair,Furniture,Las Vegas,Nevada,1,328.91,265.07,63.84
+ORD-00200,2024-12-27,CUST-1923,Consumer,Binder,Office Supplies,Portland,Oregon,2,12.9,9.5,3.4
+ORD-00201,2023-05-09,CUST-3560,Consumer,Coffee Table,Furniture,Charlotte,North Carolina,1,272.45,210.2,62.25
+ORD-00202,2024-10-01,CUST-3951,Small Business,Tablet,Technology,New York,New York,6,4295.58,3791.34,504.24
+ORD-00203,2024-08-13,CUST-2084,Corporate,Sticky Notes,Office Supplies,Columbus,Ohio,2,6.2,4.36,1.84
+ORD-00204,2024-10-19,CUST-4918,Consumer,USB Hub,Technology,Phoenix,Arizona,2,28.36,25.1,3.26
+ORD-00205,2024-05-10,CUST-2902,Consumer,Monitor Stand,Furniture,Atlanta,Georgia,1,53.95,39.16,14.79
+ORD-00206,2024-02-13,CUST-1535,Home Office,Standing Desk,Furniture,Philadelphia,Pennsylvania,1,624.84,506.56,118.28
+ORD-00207,2023-04-10,CUST-1207,Consumer,Storage Rack,Furniture,San Diego,California,4,793.96,583.6,210.36
+ORD-00208,2024-08-14,CUST-3953,Consumer,Tape Dispenser,Office Supplies,Kansas City,Missouri,2,20.44,14.4,6.04
+ORD-00209,2023-04-03,CUST-4871,Consumer,Filing Cabinet,Furniture,Houston,Texas,2,333.2,279.98,53.22
+ORD-00210,2024-10-31,CUST-3754,Corporate,Standing Desk,Furniture,Dallas,Texas,4,3898.84,2941.4,957.44
+ORD-00211,2024-01-10,CUST-1185,Corporate,Filing Cabinet,Furniture,San Antonio,Texas,2,324.52,258.12,66.4
+ORD-00212,2024-07-17,CUST-2145,Home Office,Storage Rack,Furniture,Los Angeles,California,4,741.48,589.04,152.44
+ORD-00213,2023-12-14,CUST-3284,Small Business,Paper Ream,Office Supplies,Columbus,Ohio,1,8.72,7.21,1.51
+ORD-00214,2024-12-31,CUST-2364,Home Office,Bookshelf,Furniture,Columbus,Ohio,3,493.89,396.51,97.38
+ORD-00215,2023-06-16,CUST-2609,Small Business,Binder,Office Supplies,Fort Worth,Texas,2,17.38,13.1,4.28
+ORD-00216,2024-07-30,CUST-2227,Corporate,Headset,Technology,Indianapolis,Indiana,4,715.84,589.96,125.88
+ORD-00217,2024-12-05,CUST-3577,Consumer,Storage Rack,Furniture,Fort Worth,Texas,1,154.76,119.35,35.41
+ORD-00218,2024-10-06,CUST-3953,Corporate,Stapler,Office Supplies,Boston,Massachusetts,3,39.66,29.52,10.14
+ORD-00219,2023-07-15,CUST-1077,Corporate,Desk Lamp,Furniture,San Francisco,California,6,268.08,200.82,67.26
+ORD-00220,2023-03-05,CUST-3890,Consumer,Headset,Technology,Kansas City,Missouri,8,800.72,678.4,122.32
+ORD-00221,2024-04-15,CUST-4736,Corporate,Whiteboard,Furniture,Columbus,Ohio,2,164.54,133.84,30.7
+ORD-00222,2023-08-19,CUST-4856,Small Business,Webcam,Technology,San Francisco,California,2,220.76,184.24,36.52
+ORD-00223,2024-07-27,CUST-4824,Small Business,Binder,Office Supplies,Los Angeles,California,10,100.2,77.4,22.8
+ORD-00224,2023-12-20,CUST-4910,Home Office,Laptop,Technology,Phoenix,Arizona,2,2249.92,1914.14,335.78
+ORD-00225,2023-09-20,CUST-4061,Corporate,Scanner,Technology,Phoenix,Arizona,1,156.25,134.3,21.95
+ORD-00226,2024-08-23,CUST-1980,Consumer,Scissors,Office Supplies,Houston,Texas,1,7.09,5.79,1.3
+ORD-00227,2024-04-28,CUST-1411,Corporate,Scanner,Technology,Sacramento,California,5,451.15,368.45,82.7
+ORD-00228,2024-05-02,CUST-2955,Corporate,Binder,Office Supplies,Philadelphia,Pennsylvania,1,10.73,7.52,3.21
+ORD-00229,2024-08-10,CUST-1951,Corporate,Pen Set,Office Supplies,Minneapolis,Minnesota,1,7.24,5.1,2.14
+ORD-00230,2023-02-07,CUST-4425,Consumer,Whiteboard,Furniture,Atlanta,Georgia,1,53.43,41.3,12.13
+ORD-00231,2023-12-10,CUST-2165,Corporate,Coffee Table,Furniture,San Jose,California,2,773.62,572.96,200.66
+ORD-00232,2023-07-17,CUST-4312,Consumer,Printer,Technology,Charlotte,North Carolina,1,267.2,238.09,29.11
+ORD-00233,2023-10-30,CUST-3325,Corporate,Tablet,Technology,Portland,Oregon,2,1624.3,1297.04,327.26
+ORD-00234,2023-03-30,CUST-2641,Corporate,Keyboard,Technology,San Jose,California,2,191.72,171.02,20.7
+ORD-00235,2024-04-02,CUST-4087,Consumer,Tablet,Technology,Seattle,Washington,3,755.76,617.16,138.6
+ORD-00236,2023-03-05,CUST-3735,Consumer,USB Hub,Technology,San Francisco,California,4,213.6,169.24,44.36
+ORD-00237,2024-12-07,CUST-1480,Corporate,Highlighters,Office Supplies,Columbus,Ohio,1,4.63,3.75,0.88
+ORD-00238,2024-09-12,CUST-2530,Corporate,Couch,Furniture,Denver,Colorado,4,4203.24,3124.8,1078.44
+ORD-00239,2024-11-27,CUST-4091,Corporate,Scissors,Office Supplies,Dallas,Texas,2,27.92,22.9,5.02
+ORD-00240,2023-03-05,CUST-4394,Corporate,Storage Rack,Furniture,Jacksonville,Florida,2,156.98,116.2,40.78
+ORD-00241,2024-11-27,CUST-1841,Home Office,Coffee Table,Furniture,Dallas,Texas,2,222.56,184.48,38.08
+ORD-00242,2024-07-31,CUST-1236,Corporate,Binder,Office Supplies,Seattle,Washington,3,24.3,17.31,6.99
+ORD-00243,2024-08-15,CUST-1299,Consumer,Monitor,Technology,Jacksonville,Florida,10,2084.8,1650.6,434.2
+ORD-00244,2024-04-28,CUST-1129,Consumer,Keyboard,Technology,Denver,Colorado,2,216.48,176.96,39.52
+ORD-00245,2024-01-27,CUST-2837,Small Business,Sticky Notes,Office Supplies,Los Angeles,California,1,11.04,7.78,3.26
+ORD-00246,2023-12-23,CUST-1485,Consumer,Coffee Table,Furniture,Los Angeles,California,4,1591.16,1181.28,409.88
+ORD-00247,2023-11-02,CUST-2896,Corporate,Coffee Table,Furniture,San Antonio,Texas,1,166.05,130.53,35.52
+ORD-00248,2023-07-13,CUST-4839,Small Business,Pen Set,Office Supplies,Boston,Massachusetts,5,55.85,40.15,15.7
+ORD-00249,2023-01-17,CUST-1985,Consumer,Laptop,Technology,Dallas,Texas,1,1178.96,936.01,242.95
+ORD-00250,2023-02-15,CUST-2647,Corporate,Office Chair,Furniture,Los Angeles,California,6,2931.0,2389.08,541.92
+ORD-00251,2024-08-12,CUST-2306,Corporate,Highlighters,Office Supplies,Houston,Texas,2,26.06,18.02,8.04
+ORD-00252,2024-02-28,CUST-2230,Consumer,Storage Rack,Furniture,Atlanta,Georgia,2,366.16,280.54,85.62
+ORD-00253,2024-05-22,CUST-1192,Small Business,Sticky Notes,Office Supplies,Nashville,Tennessee,1,5.1,3.91,1.19
+ORD-00254,2024-01-21,CUST-1753,Home Office,Filing Cabinet,Furniture,Phoenix,Arizona,6,1611.72,1201.74,409.98
+ORD-00255,2024-07-29,CUST-2690,Small Business,Bookshelf,Furniture,San Diego,California,1,119.25,95.7,23.55
+ORD-00256,2024-04-05,CUST-4469,Consumer,Filing Cabinet,Furniture,New York,New York,1,187.5,144.12,43.38
+ORD-00257,2023-03-16,CUST-1770,Home Office,Coffee Table,Furniture,Houston,Texas,1,171.48,125.96,45.52
+ORD-00258,2023-01-16,CUST-1867,Small Business,Notebook,Office Supplies,Denver,Colorado,3,68.88,48.21,20.67
+ORD-00259,2024-12-21,CUST-1837,Consumer,Headset,Technology,Nashville,Tennessee,2,174.98,145.16,29.82
+ORD-00260,2023-09-25,CUST-2473,Corporate,Standing Desk,Furniture,Boston,Massachusetts,1,862.45,647.33,215.12
+ORD-00261,2023-07-28,CUST-2518,Consumer,Mouse,Technology,Seattle,Washington,2,26.12,21.62,4.5
+ORD-00262,2024-03-03,CUST-2209,Consumer,USB Hub,Technology,Fort Worth,Texas,6,134.82,111.6,23.22
+ORD-00263,2023-12-12,CUST-2054,Home Office,Couch,Furniture,Dallas,Texas,1,924.9,739.66,185.24
+ORD-00264,2024-07-13,CUST-3000,Consumer,Pen Set,Office Supplies,Austin,Texas,4,63.72,52.28,11.44
+ORD-00265,2023-02-19,CUST-4130,Consumer,Mouse,Technology,New York,New York,2,40.54,35.1,5.44
+ORD-00266,2023-03-03,CUST-3530,Corporate,Tape Dispenser,Office Supplies,Indianapolis,Indiana,2,8.38,6.28,2.1
+ORD-00267,2023-01-18,CUST-3168,Home Office,Whiteboard,Furniture,New York,New York,4,809.08,615.36,193.72
+ORD-00268,2023-07-03,CUST-1438,Small Business,Filing Cabinet,Furniture,Chicago,Illinois,1,227.65,169.5,58.15
+ORD-00269,2024-02-11,CUST-1323,Consumer,Storage Rack,Furniture,Houston,Texas,4,578.84,466.8,112.04
+ORD-00270,2023-03-24,CUST-3677,Small Business,Office Chair,Furniture,Los Angeles,California,1,291.91,226.19,65.72
+ORD-00271,2023-01-10,CUST-3878,Consumer,Desk Lamp,Furniture,Charlotte,North Carolina,8,329.12,239.28,89.84
+ORD-00272,2024-06-24,CUST-4764,Consumer,Tablet,Technology,San Jose,California,6,1516.38,1339.68,176.7
+ORD-00273,2024-07-10,CUST-3308,Corporate,Headset,Technology,New York,New York,4,232.68,203.56,29.12
+ORD-00274,2024-02-12,CUST-4804,Consumer,Mouse,Technology,Fort Worth,Texas,2,128.9,104.94,23.96
+ORD-00275,2024-01-29,CUST-4094,Home Office,Notebook,Office Supplies,San Jose,California,2,47.54,39.18,8.36
+ORD-00276,2023-03-19,CUST-2395,Corporate,Storage Rack,Furniture,San Diego,California,1,148.35,125.09,23.26
+ORD-00277,2024-04-06,CUST-3009,Consumer,Desk Lamp,Furniture,Dallas,Texas,1,59.82,45.59,14.23
+ORD-00278,2024-09-25,CUST-2209,Home Office,Notebook,Office Supplies,Phoenix,Arizona,1,14.07,10.08,3.99
+ORD-00279,2024-02-03,CUST-2297,Consumer,Webcam,Technology,Dallas,Texas,1,111.95,98.52,13.43
+ORD-00280,2024-03-17,CUST-2838,Corporate,Standing Desk,Furniture,New York,New York,2,1065.92,889.3,176.62
+ORD-00281,2023-11-29,CUST-4537,Consumer,USB Hub,Technology,Nashville,Tennessee,10,427.8,353.7,74.1
+ORD-00282,2023-09-06,CUST-3342,Corporate,Stapler,Office Supplies,Los Angeles,California,1,14.58,11.02,3.56
+ORD-00283,2024-03-21,CUST-2130,Corporate,Standing Desk,Furniture,San Antonio,Texas,2,2037.44,1538.64,498.8
+ORD-00284,2024-09-23,CUST-1800,Corporate,Laptop,Technology,Fresno,California,4,3736.24,3064.44,671.8
+ORD-00285,2023-12-04,CUST-2803,Consumer,Folder Pack,Office Supplies,Los Angeles,California,1,13.18,9.17,4.01
+ORD-00286,2023-11-18,CUST-1727,Small Business,Binder,Office Supplies,Seattle,Washington,4,42.84,29.72,13.12
+ORD-00287,2023-11-30,CUST-2540,Consumer,Highlighters,Office Supplies,Los Angeles,California,2,17.56,13.02,4.54
+ORD-00288,2024-11-29,CUST-4144,Corporate,Tape Dispenser,Office Supplies,Fresno,California,4,27.36,19.56,7.8
+ORD-00289,2023-03-12,CUST-4354,Home Office,Tape Dispenser,Office Supplies,Los Angeles,California,1,7.24,5.73,1.51
+ORD-00290,2024-03-09,CUST-4232,Consumer,Storage Rack,Furniture,San Jose,California,6,646.5,504.54,141.96
+ORD-00291,2024-12-09,CUST-2713,Corporate,Highlighters,Office Supplies,San Francisco,California,6,68.76,51.0,17.76
+ORD-00292,2023-04-22,CUST-4149,Consumer,Stapler,Office Supplies,Charlotte,North Carolina,3,25.56,17.67,7.89
+ORD-00293,2024-02-14,CUST-4960,Home Office,Sticky Notes,Office Supplies,Los Angeles,California,3,9.75,7.77,1.98
+ORD-00294,2024-07-25,CUST-3377,Corporate,Headset,Technology,San Diego,California,2,295.14,243.08,52.06
+ORD-00295,2023-12-20,CUST-1100,Corporate,Monitor,Technology,Los Angeles,California,1,440.12,385.17,54.95
+ORD-00296,2024-04-11,CUST-4212,Consumer,Couch,Furniture,Los Angeles,California,1,931.52,733.2,198.32
+ORD-00297,2023-02-15,CUST-4318,Home Office,Headset,Technology,Charlotte,North Carolina,10,1256.8,1096.4,160.4
+ORD-00298,2023-09-07,CUST-3113,Consumer,Scanner,Technology,Dallas,Texas,3,446.58,357.93,88.65
+ORD-00299,2023-07-10,CUST-3623,Corporate,Storage Rack,Furniture,Miami,Florida,1,113.24,89.45,23.79
+ORD-00300,2023-08-08,CUST-1842,Consumer,Notebook,Office Supplies,Fort Worth,Texas,2,44.8,33.58,11.22
+ORD-00301,2023-07-21,CUST-2874,Consumer,Tape Dispenser,Office Supplies,Austin,Texas,3,35.43,26.25,9.18
+ORD-00302,2024-08-24,CUST-1467,Consumer,Folder Pack,Office Supplies,Chicago,Illinois,6,115.62,82.56,33.06
+ORD-00303,2024-08-27,CUST-1347,Corporate,Mouse,Technology,Phoenix,Arizona,2,47.14,38.3,8.84
+ORD-00304,2024-03-04,CUST-3442,Consumer,Bookshelf,Furniture,San Jose,California,6,1106.58,811.38,295.2
+ORD-00305,2023-06-27,CUST-3272,Consumer,Keyboard,Technology,Philadelphia,Pennsylvania,2,116.4,103.14,13.26
+ORD-00306,2023-01-10,CUST-2984,Consumer,Scissors,Office Supplies,Austin,Texas,2,24.52,17.88,6.64
+ORD-00307,2024-03-30,CUST-3001,Consumer,Filing Cabinet,Furniture,Phoenix,Arizona,1,163.15,126.72,36.43
+ORD-00308,2024-04-13,CUST-3316,Home Office,Scissors,Office Supplies,Austin,Texas,2,25.02,19.74,5.28
+ORD-00309,2024-01-11,CUST-3220,Home Office,Printer,Technology,Jacksonville,Florida,4,1353.44,1191.0,162.44
+ORD-00310,2023-09-11,CUST-2219,Small Business,Webcam,Technology,San Antonio,Texas,10,1232.0,1035.1,196.9
+ORD-00311,2023-08-31,CUST-1859,Home Office,Monitor Stand,Furniture,Portland,Oregon,3,214.98,169.86,45.12
+ORD-00312,2023-07-31,CUST-4332,Consumer,Headset,Technology,Austin,Texas,8,914.0,796.88,117.12
+ORD-00313,2023-10-27,CUST-2185,Corporate,Scissors,Office Supplies,Kansas City,Missouri,8,109.2,89.2,20.0
+ORD-00314,2024-02-26,CUST-4763,Consumer,Keyboard,Technology,San Francisco,California,1,33.49,29.29,4.2
+ORD-00315,2023-09-11,CUST-4118,Home Office,Bookshelf,Furniture,Fort Worth,Texas,2,246.56,195.24,51.32
+ORD-00316,2024-10-10,CUST-4254,Small Business,Scanner,Technology,Denver,Colorado,2,388.72,308.42,80.3
+ORD-00317,2024-05-14,CUST-2340,Corporate,Notebook,Office Supplies,Seattle,Washington,2,30.98,22.68,8.3
+ORD-00318,2023-03-06,CUST-4259,Corporate,USB Hub,Technology,Las Vegas,Nevada,1,32.01,27.32,4.69
+ORD-00319,2024-07-14,CUST-3367,Consumer,Highlighters,Office Supplies,Miami,Florida,3,29.43,24.3,5.13
+ORD-00320,2024-04-15,CUST-1066,Consumer,Tape Dispenser,Office Supplies,Dallas,Texas,10,155.9,119.3,36.6
+ORD-00321,2023-05-16,CUST-4613,Corporate,Webcam,Technology,Los Angeles,California,3,212.28,187.32,24.96
+ORD-00322,2024-10-26,CUST-1677,Consumer,Filing Cabinet,Furniture,Dallas,Texas,1,114.51,95.5,19.01
+ORD-00323,2023-03-21,CUST-1543,Corporate,Couch,Furniture,New York,New York,10,9637.2,7173.6,2463.6
+ORD-00324,2024-03-08,CUST-3842,Consumer,USB Hub,Technology,Los Angeles,California,2,86.86,76.42,10.44
+ORD-00325,2023-11-03,CUST-1561,Consumer,Stapler,Office Supplies,Charlotte,North Carolina,2,45.14,37.08,8.06
+ORD-00326,2024-09-16,CUST-3662,Consumer,Filing Cabinet,Furniture,Charlotte,North Carolina,3,400.41,317.19,83.22
+ORD-00327,2023-08-11,CUST-1355,Small Business,Monitor,Technology,Fort Worth,Texas,1,313.45,246.01,67.44
+ORD-00328,2023-05-24,CUST-2014,Consumer,Scanner,Technology,Columbus,Ohio,6,1106.22,949.08,157.14
+ORD-00329,2023-01-28,CUST-4472,Home Office,Paper Ream,Office Supplies,Austin,Texas,1,11.21,8.08,3.13
+ORD-00330,2023-02-25,CUST-4210,Small Business,Tape Dispenser,Office Supplies,San Antonio,Texas,1,7.03,5.17,1.86
+ORD-00331,2023-01-13,CUST-2479,Small Business,Tablet,Technology,San Diego,California,2,1086.08,946.36,139.72
+ORD-00332,2023-03-16,CUST-1068,Corporate,Mouse,Technology,New York,New York,2,32.46,26.04,6.42
+ORD-00333,2024-10-05,CUST-3918,Corporate,Desk Lamp,Furniture,Los Angeles,California,1,51.02,39.15,11.87
+ORD-00334,2023-11-14,CUST-1323,Corporate,Keyboard,Technology,Jacksonville,Florida,4,231.36,189.4,41.96
+ORD-00335,2024-11-28,CUST-3634,Consumer,Paper Ream,Office Supplies,New York,New York,2,12.28,9.38,2.9
+ORD-00336,2024-09-15,CUST-1225,Consumer,Stapler,Office Supplies,Los Angeles,California,1,26.35,19.16,7.19
+ORD-00337,2023-12-22,CUST-3142,Corporate,Binder,Office Supplies,Chicago,Illinois,1,5.43,3.89,1.54
+ORD-00338,2023-05-01,CUST-4159,Small Business,USB Hub,Technology,Phoenix,Arizona,2,30.2,24.48,5.72
+ORD-00339,2023-03-20,CUST-3032,Corporate,Couch,Furniture,Portland,Oregon,4,1938.96,1600.52,338.44
+ORD-00340,2024-08-10,CUST-3761,Home Office,Scanner,Technology,New York,New York,1,200.61,178.8,21.81
+ORD-00341,2024-01-08,CUST-2568,Small Business,Laptop,Technology,Jacksonville,Florida,2,2618.12,2113.94,504.18
+ORD-00342,2023-11-26,CUST-2016,Corporate,Binder,Office Supplies,Las Vegas,Nevada,3,25.83,21.0,4.83
+ORD-00343,2023-02-23,CUST-1734,Consumer,Office Chair,Furniture,Fresno,California,1,177.33,139.3,38.03
+ORD-00344,2023-11-15,CUST-2340,Consumer,Monitor Stand,Furniture,Chicago,Illinois,3,200.37,161.49,38.88
+ORD-00345,2024-04-20,CUST-2508,Corporate,Filing Cabinet,Furniture,Seattle,Washington,1,231.57,172.92,58.65
+ORD-00346,2024-02-24,CUST-1097,Consumer,Laptop,Technology,Fresno,California,4,2944.0,2402.92,541.08
+ORD-00347,2023-11-11,CUST-1425,Consumer,Sticky Notes,Office Supplies,San Jose,California,3,10.26,7.08,3.18
+ORD-00348,2023-04-06,CUST-1179,Small Business,Scissors,Office Supplies,San Diego,California,3,54.24,41.25,12.99
+ORD-00349,2024-08-17,CUST-1391,Corporate,Desk Lamp,Furniture,New York,New York,8,411.04,324.4,86.64
+ORD-00350,2023-08-31,CUST-2194,Consumer,USB Hub,Technology,San Francisco,California,1,41.85,35.74,6.11
+ORD-00351,2023-03-18,CUST-4864,Consumer,Folder Pack,Office Supplies,Los Angeles,California,1,8.36,6.37,1.99
+ORD-00352,2023-05-04,CUST-3195,Consumer,Tape Dispenser,Office Supplies,Philadelphia,Pennsylvania,1,6.63,5.39,1.24
+ORD-00353,2024-12-03,CUST-2246,Home Office,Pen Set,Office Supplies,Houston,Texas,3,49.29,39.84,9.45
+ORD-00354,2023-12-31,CUST-2623,Corporate,Binder,Office Supplies,Boston,Massachusetts,5,30.35,21.1,9.25
+ORD-00355,2024-07-23,CUST-4064,Corporate,Monitor,Technology,Boston,Massachusetts,4,830.0,739.8,90.2
+ORD-00356,2023-08-16,CUST-1535,Consumer,Standing Desk,Furniture,Fort Worth,Texas,1,526.75,392.35,134.4
+ORD-00357,2023-03-08,CUST-1809,Small Business,Bookshelf,Furniture,Los Angeles,California,1,239.67,178.62,61.05
+ORD-00358,2024-04-17,CUST-1207,Consumer,Desk Lamp,Furniture,San Jose,California,2,81.54,64.44,17.1
+ORD-00359,2023-07-11,CUST-2126,Consumer,Pen Set,Office Supplies,Columbus,Ohio,2,28.32,20.8,7.52
+ORD-00360,2024-07-17,CUST-2962,Consumer,Keyboard,Technology,San Diego,California,1,81.08,64.99,16.09
+ORD-00361,2024-07-10,CUST-4255,Consumer,Monitor Stand,Furniture,San Jose,California,2,167.06,133.78,33.28
+ORD-00362,2023-11-26,CUST-2590,Consumer,Tablet,Technology,Houston,Texas,1,806.33,647.88,158.45
+ORD-00363,2024-04-28,CUST-3168,Consumer,Filing Cabinet,Furniture,Sacramento,California,1,127.23,97.02,30.21
+ORD-00364,2023-02-27,CUST-4129,Small Business,USB Hub,Technology,San Antonio,Texas,1,49.42,39.37,10.05
+ORD-00365,2024-08-29,CUST-2302,Home Office,Folder Pack,Office Supplies,New York,New York,2,40.54,28.22,12.32
+ORD-00366,2024-07-30,CUST-4884,Consumer,Tape Dispenser,Office Supplies,Jacksonville,Florida,1,5.54,4.58,0.96
+ORD-00367,2024-09-08,CUST-1896,Consumer,Monitor Stand,Furniture,Minneapolis,Minnesota,3,116.1,96.27,19.83
+ORD-00368,2023-11-28,CUST-1243,Consumer,Bookshelf,Furniture,Nashville,Tennessee,8,1930.96,1428.08,502.88
+ORD-00369,2024-01-18,CUST-3885,Small Business,Standing Desk,Furniture,Philadelphia,Pennsylvania,3,1763.37,1282.29,481.08
+ORD-00370,2024-03-23,CUST-4243,Corporate,Monitor Stand,Furniture,Chicago,Illinois,6,618.12,468.72,149.4
+ORD-00371,2024-01-01,CUST-1914,Corporate,Sticky Notes,Office Supplies,Phoenix,Arizona,3,22.65,18.39,4.26
+ORD-00372,2024-12-19,CUST-4885,Corporate,Folder Pack,Office Supplies,New York,New York,8,146.8,102.64,44.16
+ORD-00373,2023-08-15,CUST-3619,Corporate,Stapler,Office Supplies,Philadelphia,Pennsylvania,1,8.44,6.56,1.88
+ORD-00374,2024-10-13,CUST-4626,Small Business,Highlighters,Office Supplies,Dallas,Texas,1,5.2,4.12,1.08
+ORD-00375,2023-09-20,CUST-4223,Consumer,USB Hub,Technology,Dallas,Texas,2,56.62,49.38,7.24
+ORD-00376,2024-01-23,CUST-2438,Corporate,Printer,Technology,Nashville,Tennessee,1,257.16,207.17,49.99
+ORD-00377,2024-04-07,CUST-1301,Home Office,Laptop,Technology,Philadelphia,Pennsylvania,1,1217.7,1075.83,141.87
+ORD-00378,2024-01-20,CUST-1659,Home Office,Standing Desk,Furniture,Philadelphia,Pennsylvania,3,3227.73,2375.7,852.03
+ORD-00379,2024-03-17,CUST-4860,Corporate,Desk Lamp,Furniture,Chicago,Illinois,1,23.88,19.56,4.32
+ORD-00380,2024-12-14,CUST-3269,Home Office,Binder,Office Supplies,Indianapolis,Indiana,2,12.44,10.16,2.28
+ORD-00381,2024-07-16,CUST-4440,Corporate,Laptop,Technology,Dallas,Texas,3,2748.3,2241.81,506.49
+ORD-00382,2023-07-24,CUST-1397,Consumer,Webcam,Technology,Sacramento,California,4,330.72,290.48,40.24
+ORD-00383,2024-04-27,CUST-3003,Small Business,Scanner,Technology,San Diego,California,1,124.78,105.65,19.13
+ORD-00384,2023-02-15,CUST-2078,Corporate,Webcam,Technology,Jacksonville,Florida,1,53.69,43.6,10.09
+ORD-00385,2024-11-15,CUST-2408,Home Office,Storage Rack,Furniture,Houston,Texas,2,117.46,93.42,24.04
+ORD-00386,2024-07-02,CUST-3814,Small Business,Filing Cabinet,Furniture,San Jose,California,3,381.3,280.26,101.04
+ORD-00387,2024-05-29,CUST-3339,Small Business,Folder Pack,Office Supplies,Los Angeles,California,6,136.5,104.04,32.46
+ORD-00388,2023-06-21,CUST-4981,Consumer,Laptop,Technology,San Diego,California,10,13016.6,10941.4,2075.2
+ORD-00389,2024-10-04,CUST-1605,Home Office,Monitor,Technology,Los Angeles,California,5,1746.6,1445.45,301.15
+ORD-00390,2024-06-16,CUST-2876,Small Business,Tablet,Technology,Fort Worth,Texas,1,672.38,590.84,81.54
+ORD-00391,2024-08-03,CUST-3408,Corporate,Notebook,Office Supplies,Tucson,Arizona,1,15.93,13.0,2.93
+ORD-00392,2024-07-02,CUST-4605,Consumer,Desk Lamp,Furniture,Indianapolis,Indiana,1,51.93,40.74,11.19
+ORD-00393,2024-02-17,CUST-1589,Corporate,Sticky Notes,Office Supplies,New York,New York,1,9.42,7.34,2.08
+ORD-00394,2024-05-01,CUST-4771,Consumer,Monitor Stand,Furniture,Boston,Massachusetts,2,94.38,76.36,18.02
+ORD-00395,2024-12-13,CUST-3805,Consumer,Stapler,Office Supplies,Phoenix,Arizona,1,27.69,19.87,7.82
+ORD-00396,2024-03-02,CUST-3477,Corporate,Mouse,Technology,Minneapolis,Minnesota,2,72.72,60.72,12.0
+ORD-00397,2024-01-18,CUST-4362,Consumer,Notebook,Office Supplies,Philadelphia,Pennsylvania,5,74.7,60.55,14.15
+ORD-00398,2024-08-05,CUST-1118,Consumer,Paper Ream,Office Supplies,Las Vegas,Nevada,6,47.28,36.0,11.28
+ORD-00399,2024-12-22,CUST-1815,Consumer,Scissors,Office Supplies,San Diego,California,1,19.29,14.08,5.21
+ORD-00400,2024-05-15,CUST-3433,Corporate,Tape Dispenser,Office Supplies,Fort Worth,Texas,5,38.15,30.75,7.4
+ORD-00401,2024-12-06,CUST-1370,Consumer,Bookshelf,Furniture,Portland,Oregon,1,206.88,169.18,37.7
+ORD-00402,2023-08-19,CUST-3775,Consumer,Scissors,Office Supplies,New York,New York,1,17.2,12.36,4.84
+ORD-00403,2023-05-16,CUST-3651,Consumer,Paper Ream,Office Supplies,Houston,Texas,8,106.64,83.52,23.12
+ORD-00404,2024-10-20,CUST-2127,Corporate,Monitor Stand,Furniture,Dallas,Texas,2,82.1,66.18,15.92
+ORD-00405,2024-09-30,CUST-2626,Corporate,Headset,Technology,Jacksonville,Florida,3,346.83,297.66,49.17
+ORD-00406,2024-05-08,CUST-1261,Consumer,Headset,Technology,Atlanta,Georgia,5,355.55,288.2,67.35
+ORD-00407,2023-11-02,CUST-1771,Consumer,Pen Set,Office Supplies,Boston,Massachusetts,3,51.15,37.89,13.26
+ORD-00408,2024-11-28,CUST-1573,Home Office,Binder,Office Supplies,Houston,Texas,1,7.69,5.93,1.76
+ORD-00409,2024-12-26,CUST-3343,Home Office,Mouse,Technology,San Francisco,California,6,300.84,251.52,49.32
+ORD-00410,2024-01-03,CUST-3077,Consumer,Scanner,Technology,Chicago,Illinois,1,73.72,64.64,9.08
+ORD-00411,2024-07-26,CUST-4124,Small Business,Highlighters,Office Supplies,Indianapolis,Indiana,5,23.75,18.9,4.85
+ORD-00412,2024-03-06,CUST-4228,Small Business,Storage Rack,Furniture,Phoenix,Arizona,5,851.3,668.15,183.15
+ORD-00413,2024-08-20,CUST-3376,Small Business,Mouse,Technology,San Jose,California,1,63.03,53.37,9.66
+ORD-00414,2023-02-25,CUST-4566,Small Business,Mouse,Technology,Philadelphia,Pennsylvania,10,749.6,593.6,156.0
+ORD-00415,2023-05-27,CUST-2295,Small Business,Monitor,Technology,San Jose,California,3,1060.2,923.28,136.92
+ORD-00416,2023-01-05,CUST-2851,Consumer,Stapler,Office Supplies,Fort Worth,Texas,4,45.64,32.68,12.96
+ORD-00417,2023-05-13,CUST-3516,Corporate,Desk Lamp,Furniture,Sacramento,California,1,38.3,32.25,6.05
+ORD-00418,2024-01-18,CUST-4891,Consumer,Scanner,Technology,Chicago,Illinois,1,184.88,151.51,33.37
+ORD-00419,2024-12-11,CUST-4592,Consumer,USB Hub,Technology,San Jose,California,1,23.41,20.71,2.7
+ORD-00420,2023-10-25,CUST-2867,Home Office,Monitor Stand,Furniture,Dallas,Texas,10,738.7,612.1,126.6
+ORD-00421,2024-05-16,CUST-2471,Home Office,USB Hub,Technology,New York,New York,1,22.8,17.85,4.95
+ORD-00422,2023-01-23,CUST-3415,Corporate,Laptop,Technology,San Antonio,Texas,3,3432.39,2760.48,671.91
+ORD-00423,2024-08-31,CUST-1196,Corporate,Pen Set,Office Supplies,New York,New York,1,5.76,4.39,1.37
+ORD-00424,2023-09-16,CUST-2943,Home Office,Laptop,Technology,Phoenix,Arizona,1,1141.2,930.83,210.37
+ORD-00425,2024-09-12,CUST-3870,Consumer,Notebook,Office Supplies,Austin,Texas,4,70.56,55.52,15.04
+ORD-00426,2024-05-24,CUST-1813,Corporate,Scissors,Office Supplies,Sacramento,California,1,9.51,7.3,2.21
+ORD-00427,2024-07-15,CUST-3033,Small Business,Tape Dispenser,Office Supplies,Philadelphia,Pennsylvania,5,20.65,15.1,5.55
+ORD-00428,2024-08-10,CUST-3740,Corporate,Scissors,Office Supplies,New York,New York,3,49.98,35.04,14.94
+ORD-00429,2024-04-12,CUST-2212,Consumer,Keyboard,Technology,Atlanta,Georgia,3,281.43,238.98,42.45
+ORD-00430,2024-03-12,CUST-4025,Consumer,Pen Set,Office Supplies,New York,New York,1,6.35,4.66,1.69
+ORD-00431,2024-03-24,CUST-4912,Corporate,Notebook,Office Supplies,San Antonio,Texas,2,23.3,18.96,4.34
+ORD-00432,2024-04-12,CUST-2113,Home Office,Tape Dispenser,Office Supplies,Nashville,Tennessee,1,12.37,8.84,3.53
+ORD-00433,2024-12-13,CUST-3975,Consumer,Stapler,Office Supplies,Los Angeles,California,2,61.34,46.44,14.9
+ORD-00434,2024-03-24,CUST-1742,Corporate,Folder Pack,Office Supplies,New York,New York,8,156.72,111.2,45.52
+ORD-00435,2023-05-14,CUST-2978,Small Business,USB Hub,Technology,Dallas,Texas,1,14.97,12.22,2.75
+ORD-00436,2024-11-25,CUST-3149,Home Office,Storage Rack,Furniture,Houston,Texas,2,393.2,290.26,102.94
+ORD-00437,2024-12-05,CUST-3869,Corporate,Filing Cabinet,Furniture,San Jose,California,1,252.28,192.83,59.45
+ORD-00438,2024-07-25,CUST-4653,Small Business,Keyboard,Technology,Austin,Texas,1,63.38,52.85,10.53
+ORD-00439,2024-05-18,CUST-2313,Consumer,Pen Set,Office Supplies,Austin,Texas,4,49.76,38.44,11.32
+ORD-00440,2023-03-22,CUST-2880,Corporate,Standing Desk,Furniture,Portland,Oregon,2,1193.84,991.78,202.06
+ORD-00441,2024-10-31,CUST-1072,Consumer,Coffee Table,Furniture,Jacksonville,Florida,8,2802.0,2093.6,708.4
+ORD-00442,2024-10-14,CUST-2247,Small Business,Couch,Furniture,Fresno,California,1,616.87,518.01,98.86
+ORD-00443,2024-04-10,CUST-2359,Corporate,Couch,Furniture,Seattle,Washington,1,658.1,517.98,140.12
+ORD-00444,2024-11-05,CUST-1908,Consumer,Whiteboard,Furniture,Jacksonville,Florida,5,554.6,461.7,92.9
+ORD-00445,2024-05-19,CUST-1575,Home Office,Sticky Notes,Office Supplies,Los Angeles,California,6,42.42,34.02,8.4
+ORD-00446,2024-02-07,CUST-1883,Corporate,Highlighters,Office Supplies,Los Angeles,California,4,30.48,21.28,9.2
+ORD-00447,2024-08-25,CUST-1504,Home Office,Storage Rack,Furniture,Fresno,California,2,140.28,109.62,30.66
+ORD-00448,2023-02-19,CUST-3266,Small Business,Tape Dispenser,Office Supplies,Tucson,Arizona,3,42.96,30.09,12.87
+ORD-00449,2023-06-27,CUST-3992,Home Office,Tablet,Technology,Columbus,Ohio,2,910.26,721.84,188.42
+ORD-00450,2024-09-15,CUST-4751,Corporate,USB Hub,Technology,Sacramento,California,1,52.43,43.97,8.46
+ORD-00451,2024-02-27,CUST-3467,Home Office,Binder,Office Supplies,Portland,Oregon,3,26.19,20.49,5.7
+ORD-00452,2024-07-20,CUST-3591,Consumer,Webcam,Technology,San Francisco,California,3,386.58,338.73,47.85
+ORD-00453,2023-07-02,CUST-3063,Corporate,Standing Desk,Furniture,Denver,Colorado,6,4350.6,3355.5,995.1
+ORD-00454,2024-12-28,CUST-2709,Corporate,Scissors,Office Supplies,Phoenix,Arizona,2,36.94,26.34,10.6
+ORD-00455,2023-01-26,CUST-2560,Consumer,Paper Ream,Office Supplies,Houston,Texas,3,44.58,30.84,13.74
+ORD-00456,2023-05-30,CUST-4438,Consumer,Paper Ream,Office Supplies,Denver,Colorado,1,5.98,4.26,1.72
+ORD-00457,2024-11-22,CUST-4028,Corporate,Scanner,Technology,San Diego,California,3,473.94,379.92,94.02
+ORD-00458,2024-12-10,CUST-3721,Consumer,Desk Lamp,Furniture,Fresno,California,2,146.4,117.82,28.58
+ORD-00459,2023-01-14,CUST-4046,Consumer,Couch,Furniture,Las Vegas,Nevada,3,3356.04,2540.67,815.37
+ORD-00460,2024-08-25,CUST-3238,Home Office,Mouse,Technology,Phoenix,Arizona,1,23.2,18.87,4.33
+ORD-00461,2023-06-27,CUST-4010,Corporate,Desk Lamp,Furniture,Phoenix,Arizona,4,130.4,107.56,22.84
+ORD-00462,2023-01-06,CUST-2353,Corporate,Pen Set,Office Supplies,Chicago,Illinois,6,49.98,41.22,8.76
+ORD-00463,2024-09-22,CUST-4453,Corporate,Storage Rack,Furniture,Jacksonville,Florida,2,126.92,96.04,30.88
+ORD-00464,2023-07-08,CUST-3132,Consumer,Desk Lamp,Furniture,Jacksonville,Florida,5,207.15,165.75,41.4
+ORD-00465,2024-11-10,CUST-2359,Consumer,Tablet,Technology,Austin,Texas,10,8741.5,6983.2,1758.3
+ORD-00466,2023-01-10,CUST-1469,Corporate,Storage Rack,Furniture,Minneapolis,Minnesota,5,396.9,334.1,62.8
+ORD-00467,2024-01-26,CUST-4751,Home Office,Webcam,Technology,Jacksonville,Florida,4,280.76,221.8,58.96
+ORD-00468,2024-01-19,CUST-3106,Home Office,Office Chair,Furniture,Phoenix,Arizona,1,376.24,302.43,73.81
+ORD-00469,2023-04-09,CUST-1685,Small Business,Scissors,Office Supplies,New York,New York,4,20.72,15.16,5.56
+ORD-00470,2024-12-02,CUST-2737,Home Office,USB Hub,Technology,Charlotte,North Carolina,1,53.16,42.89,10.27
+ORD-00471,2024-04-15,CUST-3936,Consumer,Laptop,Technology,Chicago,Illinois,4,3285.0,2903.8,381.2
+ORD-00472,2023-09-22,CUST-2669,Consumer,Desk Lamp,Furniture,Philadelphia,Pennsylvania,1,39.16,32.53,6.63
+ORD-00473,2024-09-25,CUST-1259,Home Office,Standing Desk,Furniture,San Antonio,Texas,3,1955.58,1579.68,375.9
+ORD-00474,2024-09-13,CUST-1354,Consumer,Sticky Notes,Office Supplies,San Diego,California,2,15.72,11.92,3.8
+ORD-00475,2023-05-20,CUST-4058,Consumer,Scissors,Office Supplies,Phoenix,Arizona,5,67.6,53.05,14.55
+ORD-00476,2024-10-25,CUST-2528,Small Business,Scanner,Technology,Los Angeles,California,2,136.36,112.54,23.82
+ORD-00477,2024-07-14,CUST-4878,Consumer,Headset,Technology,Houston,Texas,1,173.61,138.2,35.41
+ORD-00478,2023-07-08,CUST-1904,Corporate,Monitor,Technology,Chicago,Illinois,5,2198.15,1749.6,448.55
+ORD-00479,2024-07-16,CUST-2889,Corporate,Monitor,Technology,Houston,Texas,8,1934.32,1594.8,339.52
+ORD-00480,2024-01-01,CUST-1525,Corporate,Webcam,Technology,Columbus,Ohio,2,259.96,222.02,37.94
+ORD-00481,2024-09-23,CUST-3700,Consumer,Storage Rack,Furniture,Fort Worth,Texas,1,176.75,128.85,47.9
+ORD-00482,2023-11-17,CUST-2008,Home Office,Sticky Notes,Office Supplies,Phoenix,Arizona,1,5.7,4.16,1.54
+ORD-00483,2024-05-06,CUST-2895,Corporate,Tape Dispenser,Office Supplies,Jacksonville,Florida,4,24.76,18.32,6.44
+ORD-00484,2023-05-24,CUST-4650,Corporate,Monitor,Technology,Seattle,Washington,3,1405.5,1119.09,286.41
+ORD-00485,2024-08-18,CUST-3371,Corporate,Office Chair,Furniture,Jacksonville,Florida,2,751.06,544.34,206.72
+ORD-00486,2023-06-02,CUST-2498,Consumer,Folder Pack,Office Supplies,Seattle,Washington,2,23.12,17.56,5.56
+ORD-00487,2024-02-11,CUST-2490,Corporate,Folder Pack,Office Supplies,San Francisco,California,1,18.33,14.84,3.49
+ORD-00488,2024-08-02,CUST-4885,Corporate,Stapler,Office Supplies,Seattle,Washington,1,18.92,14.67,4.25
+ORD-00489,2024-05-14,CUST-1949,Consumer,Office Chair,Furniture,Indianapolis,Indiana,2,709.32,530.02,179.3
+ORD-00490,2024-04-10,CUST-4610,Consumer,Highlighters,Office Supplies,Los Angeles,California,1,13.24,9.75,3.49
+ORD-00491,2023-09-27,CUST-3370,Corporate,USB Hub,Technology,San Antonio,Texas,2,82.42,65.74,16.68
+ORD-00492,2024-01-21,CUST-4984,Small Business,Monitor Stand,Furniture,Boston,Massachusetts,5,272.4,203.5,68.9
+ORD-00493,2023-01-07,CUST-3055,Small Business,Filing Cabinet,Furniture,New York,New York,1,231.49,189.39,42.1
+ORD-00494,2024-01-06,CUST-3465,Home Office,Mouse,Technology,San Diego,California,3,90.51,79.53,10.98
+ORD-00495,2024-05-05,CUST-1863,Corporate,Desk Lamp,Furniture,New York,New York,1,21.93,16.94,4.99
+ORD-00496,2024-10-06,CUST-3099,Consumer,Office Chair,Furniture,Chicago,Illinois,2,970.94,756.58,214.36
+ORD-00497,2024-07-31,CUST-3611,Consumer,Binder,Office Supplies,Fresno,California,2,12.22,9.04,3.18
+ORD-00498,2024-05-08,CUST-1698,Consumer,Bookshelf,Furniture,Nashville,Tennessee,3,638.1,524.58,113.52
+ORD-00499,2023-09-28,CUST-1686,Home Office,Printer,Technology,Columbus,Ohio,1,112.33,95.15,17.18
+ORD-00500,2023-01-17,CUST-1828,Corporate,Sticky Notes,Office Supplies,Las Vegas,Nevada,5,35.05,28.15,6.9
